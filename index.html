@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KOLAB ERA — Architectural Hoodies &amp; Shirts | Phnom Penh</title>
-  <meta name="description" content="Heavyweight minimalist hoodies and boxy cotton shirts. Seamless checkout with Bakong KHQR and Card payment. English & Khmer." />
+  <meta name="description" content="Heavyweight minimalist hoodies and boxy cotton shirts. Pay with Bakong KHQR and order on Telegram. English & Khmer." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' fill='none'%3E%3Crect x='2' y='2' width='32' height='32' rx='9' fill='%23111111'/%3E%3Cpath d='M12 9.5V26M20.5 15.5L13 21.2M15.8 19.2L21 26' stroke='%23F7F6F3' stroke-width='4'/%3E%3Cpath d='M26.5 20.8L29.4 23.7L26.5 26.6L23.6 23.7Z' fill='%23E1232E'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1108,6 +1108,13 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
 @media (max-width: 820px) { .hero-visual .hero-img-frame { min-height: 470px; } .hero-flip { inset: 56px 8px 112px; } }
 @media (max-width: 820px) { .outfit-panel { grid-template-columns: 1fr; border-radius: 26px; } .of-foot .btn { width: 100%; } }
 
+/* Telegram */
+.btn-tg { background: #1b7fb5; color: #ffffff; }
+.btn-tg:hover { background: #156a98; transform: translateY(-2px); }
+.tg-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font-weight: 600; }
+.tg-link:hover { text-decoration: underline; }
+.receipt-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+
 /* Saved items */
 .saved-btn { position: relative; }
 .saved-btn .saved-count { position: absolute; top: -1px; right: -3px; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 999px; background: #d01c28; color: #ffffff; font-size: 10.5px; font-weight: 700; display: grid; place-items: center; }
@@ -1171,7 +1178,7 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
         <a href="#lookbook" class="nav-link" data-i18n="navLookbook">Lookbook</a>
         <a href="#payment-section" class="nav-link nav-link-khqr">
           <span class="khqr-dot"></span>
-          <span data-i18n="navPayment">KHQR &amp; Card</span>
+          <span data-i18n="navPayment">KHQR</span>
         </a>
       </nav>
 
@@ -1220,7 +1227,7 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
       <button type="button" data-jump="shirts" data-i18n="navShirts">Shirts</button>
       <button type="button" data-open-saved><span data-i18n="savedTitle">Saved</span> (<span class="saved-count">0</span>)</button>
       <a href="#lookbook" class="mobile-close-link" data-i18n="navLookbook">Lookbook</a>
-      <a href="#payment-section" class="mobile-close-link" data-i18n="navPayment">KHQR &amp; Card</a>
+      <a href="#payment-section" class="mobile-close-link" data-i18n="navPayment">KHQR</a>
       <div class="mobile-curr-row">
         <span data-i18n="languageLabel">Language</span>
         <div class="mobile-curr-btns">
@@ -1259,7 +1266,7 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
 
             <p class="hero-desc" id="heroDesc">
               Architectural 480 GSM hoodies and crisp everyday shirts cut in limited runs.
-              Pay seamlessly with <strong>Bakong KHQR</strong> or <strong>Credit / Debit Card</strong>.
+              Pay seamlessly with <strong>Bakong KHQR</strong>.
             </p>
 
             <div class="hero-cta-row">
@@ -1288,8 +1295,8 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
               <p class="metric-lbl" data-i18n="metricDelivery">PP Express</p>
             </div>
             <div>
-              <p class="metric-num">4.9<svg class="metric-star-svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></p>
-              <p class="metric-lbl" data-i18n="metricReviews">880+ Reviews</p>
+              <p class="metric-num">12</p>
+              <p class="metric-lbl" data-i18n="metricReviews">Kolab Designs</p>
             </div>
           </div>
         </div>
@@ -1419,17 +1426,15 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
             <p class="eyebrow light" data-i18n="payEyebrow">Frictionless Checkout</p>
             <h2 class="section-title light" id="payTitle">Pay your way.<br />Instant &amp; secure.</h2>
             <p class="body-copy light" id="payDesc">
-              Scan with any Cambodian banking app using <strong>Bakong KHQR</strong> (ABA, ACLEDA, Wing, Canadia, Sathapana &amp; more) or pay globally with <strong>Visa, Mastercard, or AMEX</strong>.
+              Scan with any Cambodian banking app using <strong>Bakong KHQR</strong> (ABA, ACLEDA, Wing, Canadia, Sathapana &amp; more).
             </p>
             <div class="payment-badges-row">
               <span class="pay-badge khqr-solid">KHQR</span>
               <span class="pay-badge">BAKONG</span>
-              <span class="pay-badge">VISA</span>
-              <span class="pay-badge">MASTERCARD</span>
               <span class="pay-badge">USD / KHR</span>
             </div>
             <button type="button" class="btn btn-light" id="demoCheckoutBtn">
-              <span data-i18n="tryCheckoutBtn">Try Checkout Demo</span>
+              <span data-i18n="tryCheckoutBtn">Go to Checkout</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
             </button>
 
@@ -1454,17 +1459,6 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
               </div>
             </div>
 
-            <div class="mini-credit-card">
-              <div class="mini-cc-top">
-                <span class="mini-chip"></span>
-                <span class="mini-brand">VISA</span>
-              </div>
-              <p class="mini-cc-num">•••• &nbsp;•••• &nbsp;•••• &nbsp;4242</p>
-              <div class="mini-cc-bot">
-                <span>KOLAB MEMBER</span>
-                <span>08/29</span>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -1485,6 +1479,7 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
           </div>
           <p data-i18n="footerTagline">Minimalist heavyweight hoodies &amp; everyday shirts designed in Phnom Penh, Cambodia.</p>
           <p class="mono-small">Street 240, BKK1 · Phnom Penh</p>
+          <a class="tg-link" href="https://t.me/MonyrachanaRom" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.100l-4.800-1.500c-1-.3-1.100-1 .2-1.500L20.500 2.800c.9-.3 1.600.2 1.400 1.500z"/></svg><span>@MonyrachanaRom</span></a>
         </div>
 
         <div class="footer-col">
@@ -1497,8 +1492,6 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
         <div class="footer-col">
           <h4 data-i18n="footerPayments">Payments</h4>
           <span>Bakong KHQR (USD / KHR)</span>
-          <span>Visa &amp; Mastercard</span>
-          <span data-i18n="footerCod">Cash on Delivery (PP)</span>
         </div>
 
         <div class="footer-col">
@@ -1513,7 +1506,7 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
 
       <div class="footer-bottom">
         <span>© 2026 <span class="wordmark">kolab <span class="brand-shop-red">era</span></span> · HTML · CSS · JS</span>
-        <span data-i18n="footerDemoNote">Demo storefront — connect live Bakong API &amp; Stripe/ABA PayWay keys for real charges.</span>
+        <span data-i18n="footerDemoNote">Orders are sent through Telegram.</span>
       </div>
     </div>
   </footer>
@@ -1578,7 +1571,7 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
       </div>
 
       <button type="button" class="btn btn-primary btn-full" id="proceedCheckoutBtn">
-        <span data-i18n="checkoutCta">Checkout · KHQR &amp; Card</span>
+        <span data-i18n="checkoutCta">Checkout · KHQR</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
       </button>
     </div>
@@ -1603,15 +1596,15 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
             <div class="form-grid">
               <div class="field">
                 <label for="shipName" data-i18n="fieldFullName">Full Name</label>
-                <input type="text" id="shipName" value="Sokha Dara" required />
+                <input type="text" id="shipName" autocomplete="name" required />
               </div>
               <div class="field">
                 <label for="shipPhone" data-i18n="fieldPhone">Phone Number</label>
-                <input type="tel" id="shipPhone" value="+855 12 345 678" required />
+                <input type="tel" id="shipPhone" autocomplete="tel" placeholder="012 345 678" required />
               </div>
               <div class="field full">
                 <label for="shipAddress" data-i18n="fieldAddress">Street Address / Condo</label>
-                <input type="text" id="shipAddress" value="No. 18, Street 240, BKK1" required />
+                <input type="text" id="shipAddress" autocomplete="street-address" required />
               </div>
               <div class="field">
                 <label for="shipCity" data-i18n="fieldCity">City / Province</label>
@@ -1636,18 +1629,6 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
 
           <div class="co-section">
             <h3 class="co-step"><span>2</span> <em data-i18n="stepPayment">Payment Method</em></h3>
-            <div class="pay-tabs" id="payTabs">
-              <span class="pay-tab-pill" id="payTabPill"></span>
-              <button type="button" class="pay-tab active" data-method="khqr">
-                <span class="khqr-mini-tag">KHQR</span>
-                <span data-i18n="tabKhqr">Bakong KHQR</span>
-              </button>
-              <button type="button" class="pay-tab" data-method="card">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
-                <span data-i18n="tabCard">Credit / Debit Card</span>
-              </button>
-            </div>
-
             <div class="pay-panel" id="panelKhqr">
               <div class="khqr-layout">
                 <div class="khqr-card-frame" id="khqrCardFrame">
@@ -1676,70 +1657,15 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
                     <button type="button" class="btn btn-outline btn-sm" id="copyKhqrBtn" data-i18n="copyKhqr">Copy KHQR String</button>
                     <button type="button" class="btn btn-outline btn-sm" id="downloadKhqrBtn" data-i18n="saveQrImg">Save QR Image</button>
                   </div>
-                  <button type="button" class="btn btn-khqr btn-full" id="confirmKhqrBtn">
-                    <span data-i18n="confirmKhqrBtn">I Have Paid</span>
+                  <p class="card-error" id="orderError" role="alert" hidden></p>
+                  <button type="button" class="btn btn-tg btn-full" id="confirmKhqrBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.100l-4.800-1.500c-1-.3-1.100-1 .2-1.500L20.500 2.800c.9-.3 1.600.2 1.400 1.500z"/></svg><span data-i18n="confirmKhqrBtn">I Have Paid · Send Order</span>
                   </button>
-                  <p class="sandbox-note" data-i18n="sandboxNote">Keep your bank receipt. The shop checks each payment by hand.</p>
+                  <p class="sandbox-note" data-i18n="sandboxNote">Telegram opens with your order written for you. Press Send, then add a photo of your bank receipt.</p>
                 </div>
               </div>
             </div>
 
-            <div class="pay-panel" id="panelCard" hidden>
-              <div class="card-3d-wrap">
-                <div class="card-3d" id="virtualCard">
-                  <div class="card-face card-front">
-                    <div class="vc-top">
-                      <span class="vc-chip"></span>
-                      <span class="vc-brand" id="vcBrand">VISA</span>
-                    </div>
-                    <p class="vc-number" id="vcNumber">•••• &nbsp;•••• &nbsp;•••• &nbsp;••••</p>
-                    <div class="vc-bottom">
-                      <div>
-                        <small data-i18n="cardHolderShort">Card Holder</small>
-                        <p id="vcHolder">YOUR NAME</p>
-                      </div>
-                      <div>
-                        <small data-i18n="cardExpiryShort">Expires</small>
-                        <p id="vcExpiry">MM/YY</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="card-face card-back">
-                    <div class="vc-stripe"></div>
-                    <div class="vc-cvv-row">
-                      <span class="vc-sig">Authorized Signature</span>
-                      <span class="vc-cvv" id="vcCvv">•••</span>
-                    </div>
-                    <p class="vc-back-note">256-bit TLS Encrypted Checkout · <span class="wordmark">kolab <span class="brand-shop-red">era</span></span></p>
-                  </div>
-                </div>
-              </div>
-
-              <form id="cardForm" class="card-form" novalidate>
-                <div class="field full">
-                  <label for="cardHolder" data-i18n="fieldCardName">Name on Card</label>
-                  <input type="text" id="cardHolder" placeholder="SOKHA DARA" autocomplete="cc-name" />
-                </div>
-                <div class="field full">
-                  <label for="cardNumber" data-i18n="fieldCardNumber">Card Number</label>
-                  <input type="text" id="cardNumber" inputmode="numeric" maxlength="19" placeholder="4242 4242 4242 4242" autocomplete="cc-number" />
-                </div>
-                <div class="form-grid">
-                  <div class="field">
-                    <label for="cardExpiry" data-i18n="fieldExpiry">Expiry (MM/YY)</label>
-                    <input type="text" id="cardExpiry" inputmode="numeric" maxlength="5" placeholder="08/29" autocomplete="cc-exp" />
-                  </div>
-                  <div class="field">
-                    <label for="cardCvv" data-i18n="fieldCvv">CVV / CVC</label>
-                    <input type="text" id="cardCvv" inputmode="numeric" maxlength="4" placeholder="123" autocomplete="cc-csc" />
-                  </div>
-                </div>
-                <p class="card-error" id="cardError" hidden></p>
-                <button type="submit" class="btn btn-primary btn-full" id="payCardBtn">
-                  <span id="payCardBtnText">Pay Now</span>
-                </button>
-              </form>
-            </div>
           </div>
         </div>
 
@@ -1763,11 +1689,13 @@ html[lang="km"] .outfit-title { font-family: "Kantumruy Pro", sans-serif; font-w
             <path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M15 27l7 7 15-15"/>
           </svg>
         </div>
-        <p class="eyebrow" data-i18n="receiptEyebrow">Payment Confirmed</p>
-        <h2 data-i18n="receiptHeading">Thank you for your order!</h2>
-        <p class="receipt-sub" data-i18n="receiptSub">We're packing your KOLAB ERA pieces in Phnom Penh.</p>
+        <p class="eyebrow" data-i18n="receiptEyebrow">One last step</p>
+        <h2 data-i18n="receiptHeading">Press Send in Telegram</h2>
+        <p class="receipt-sub" data-i18n="receiptSub">The shop gets your order only after you press Send. Then add a photo of your bank receipt. If the message is empty, copy the order and paste it.</p>
         <div class="receipt-card" id="receiptDetails"></div>
         <div class="receipt-actions">
+          <a class="btn btn-tg" id="tgOrderLink" href="https://t.me/MonyrachanaRom" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.100l-4.800-1.500c-1-.3-1.100-1 .2-1.500L20.500 2.800c.9-.3 1.600.2 1.400 1.500z"/></svg><span data-i18n="tgOpen">Open Telegram</span></a>
+          <button type="button" class="btn btn-outline" id="copyOrderBtn" data-i18n="copyOrder">Copy order</button>
           <button type="button" class="btn btn-primary" id="continueShoppingBtn" data-i18n="continueShopping">Continue Shopping</button>
         </div>
       </div>
@@ -1921,7 +1849,7 @@ window.generateQrMatrix = (function () {
   const I18N = {
     en: {
       navShopAll: 'Shop All', navHoodies: 'Hoodies', navShirts: 'Shirts', navLookbook: 'Lookbook',
-      navPayment: 'KHQR & Card', navBag: 'Bag', languageLabel: 'Language', currencyLabel: 'Currency',
+      navPayment: 'KHQR', navBag: 'Bag', languageLabel: 'Language', currencyLabel: 'Currency',
       flipHint: 'Tap or drag to spin', savedTitle: 'Saved', savedEmpty: 'Nothing saved yet. Tap the heart on any product to keep it here.', savedChoose: 'Choose size',
       outfitTitle: 'build your outfit', outfitHoodie: 'Hoodie', outfitShirt: 'Shirt', outfitTotal: 'Total for both', outfitAdd: 'Add both to bag', outfitAdded: 'Both items are in your bag',
       pairTitle: 'Goes well with', finderOpen: 'Find my size', finderHeight: 'Height (cm)', finderWeight: 'Weight (kg)', finderBtn: 'Check',
@@ -1929,13 +1857,13 @@ window.generateQrMatrix = (function () {
       qvFront: 'Front', qvBackView: 'Back', searchPlaceholder: 'Search hoodies, heavyweight tees, polo shirts...', clearBtn: 'Clear',
       heroStatus: 'Season 04 · Live Now', heroKhqrBadge: 'Bakong KHQR Ready',
       heroLine1: 'wear the', bestTitle: 'Best Sellers', bestSaleBtn: 'See discounts', filterSale: 'Discount',
-      heroDescHtml: 'Architectural 480 GSM hoodies and crisp everyday shirts cut in limited runs. Pay seamlessly with <strong>Bakong KHQR</strong> or <strong>Credit / Debit Card</strong>.',
+      heroDescHtml: 'Architectural 480 GSM hoodies and crisp everyday shirts cut in limited runs. Pay seamlessly with <strong>Bakong KHQR</strong>.',
       ctaShopHoodies: 'Shop Hoodies', ctaExploreShirts: 'Explore Shirts',
-      metricGsm: 'GSM Fleece', metricDelivery: 'PP Express', metricReviews: '880+ Reviews',
+      metricGsm: 'GSM Fleece', metricDelivery: 'PP Express', metricReviews: 'Kolab Designs',
       featuredDrop: 'Featured Drop',
       marqueeItems: [
         '480 GSM FRENCH TERRY', '290 GSM HEAVYWEIGHT TEES', 'BAKONG KHQR INSTANT PAY',
-        'VISA & MASTERCARD ACCEPTED', 'FREE DELIVERY OVER $30', 'PROMO: KOLAB10 FOR 10% OFF'
+        'ORDER ON TELEGRAM', 'FREE DELIVERY OVER $30', 'PROMO: KOLAB10 FOR 10% OFF'
       ],
       collectionEyebrow: 'Collection · Season 04', collectionTitle: 'Hoodies & Shirts',
       filterAll: 'All', filterHoodies: 'Hoodies', filterShirts: 'Shirts',
@@ -1946,36 +1874,36 @@ window.generateQrMatrix = (function () {
       lookFabric: 'Fabric', lookSizes: 'Sizes', lookDelivery: 'Delivery', lookShop: (price) => `Shop this tee · ${price}`,
       lookDeliveryVal: 'Same day in Phnom Penh if you order before 4 PM. Provinces 1–2 days.',
       payEyebrow: 'Frictionless Checkout', payTitleHtml: 'Pay your way.<br />Instant &amp; secure.',
-      payDescHtml: 'Scan with any Cambodian banking app using <strong>Bakong KHQR</strong> (ABA, ACLEDA, Wing, Canadia, Sathapana &amp; more) or pay globally with <strong>Visa, Mastercard, or AMEX</strong>.',
-      tryCheckoutBtn: 'Try Checkout Demo', scanAnyBank: 'Scan with any bank app',
+      payDescHtml: 'Scan with any Cambodian banking app using <strong>Bakong KHQR</strong> (ABA, ACLEDA, Wing, Canadia, Sathapana &amp; more).',
+      tryCheckoutBtn: 'Go to Checkout', scanAnyBank: 'Scan with any bank app',
       footerTagline: 'Minimalist heavyweight hoodies & everyday shirts designed in Phnom Penh, Cambodia.',
-      footerShop: 'Shop', footerAll: 'All Pieces', footerPayments: 'Payments', footerCod: 'Cash on Delivery (PP)',
+      footerShop: 'Shop', footerAll: 'All Pieces', footerPayments: 'Payments',
       footerEarly: 'Early Access', joinBtn: 'Join',
       footerPromoHtml: 'Use code <code>KOLAB10</code> for 10% off or <code>KHQR5</code> for 5% off.',
-      footerDemoNote: 'Demo storefront — connect live Bakong API & Stripe/ABA PayWay keys for real charges.',
+      footerDemoNote: 'Orders are sent through Telegram.',
       cartTitle: 'Your Bag', itemsSingular: 'item', itemsPlural: 'items',
       freeShipUnlocked: 'You unlocked FREE express delivery!',
       freeShipMore: (amt) => `Add ${amt} more for free delivery`,
       cartEmpty: 'Your bag is currently empty.', browseCollection: 'Browse Collection', removeBtn: 'Remove',
       promoPlaceholder: 'Promo code (KOLAB10 / KHQR5)', applyBtn: 'Apply',
       subtotalLabel: 'Subtotal', discountLabel: 'Discount', deliveryLabel: 'Delivery', freeLabel: 'FREE',
-      totalLabel: 'Total', totalDueLabel: 'Total Due', checkoutCta: 'Checkout · KHQR & Card',
+      totalLabel: 'Total', totalDueLabel: 'Total Due', checkoutCta: 'Checkout · KHQR',
       secureCheckout: 'Secure Checkout', completeOrder: 'Complete Your Order', orderConfirmedTitle: 'Order Confirmed',
       stepDelivery: 'Delivery Details', fieldFullName: 'Full Name', fieldPhone: 'Phone Number',
       fieldAddress: 'Street Address / Condo', fieldCity: 'City / Province', fieldCurrency: 'Pay In Currency',
-      stepPayment: 'Payment Method', tabKhqr: 'Bakong KHQR', tabCard: 'Credit / Debit Card',
+      stepPayment: 'Payment Method', tabKhqr: 'Bakong KHQR',
       awaitingScan: 'Awaiting payment scan',
       khqrTip: (amt) => `Scan, check the name is MONYRACHANA ROM, then enter ${amt} in your bank app.`,
       copyKhqr: 'Copy KHQR String', saveQrImg: 'Save QR Image',
-      confirmKhqrBtn: 'I Have Paid',
-      sandboxNote: 'Keep your bank receipt. The shop checks each payment by hand.',
+      confirmKhqrBtn: 'I Have Paid · Send Order',
+      sandboxNote: 'Telegram opens with your order written for you. Press Send, then add a photo of your bank receipt.',
       cardHolderShort: 'Card Holder', cardExpiryShort: 'Expires', fieldCardName: 'Name on Card',
       fieldCardNumber: 'Card Number', fieldExpiry: 'Expiry (MM/YY)', fieldCvv: 'CVV / CVC',
       payNow: (amt) => `Pay ${amt} Now`, authorizingCard: 'Authorizing Card...',
-      orderSummaryTitle: 'Order Summary', receiptEyebrow: 'Payment Confirmed', receiptHeading: 'Thank you for your order!',
-      receiptSub: "We're packing your KOLAB ERA pieces in Phnom Penh.", continueShopping: 'Continue Shopping',
+      orderSummaryTitle: 'Order Summary', receiptEyebrow: 'One last step', receiptHeading: 'Press Send in Telegram',
+      receiptSub: 'The shop gets your order only after you press Send. Then add a photo of your bank receipt. If the message is empty, copy the order and paste it.', continueShopping: 'Continue Shopping',
       recOrderId: 'Order ID', recMethod: 'Payment Method', recRef: 'Reference', recAmount: 'Amount Paid',
-      recDeliver: 'Deliver To', recPhone: 'Phone', recStatus: 'Status', recPreparing: 'Preparing Dispatch', recChecking: 'Payment not checked yet', recTotal: 'Order Total', receiptSubKhqr: 'Keep your bank receipt. We pack your order after we check the payment.', orderPlaced: 'Order placed',
+      recDeliver: 'Deliver To', recPhone: 'Phone', recStatus: 'Status', recPreparing: 'Preparing Dispatch', recChecking: 'Payment not checked yet', recTotal: 'Order Total', orderReady: 'Your order is ready to send', tgOpen: 'Open Telegram', copyOrder: 'Copy order', orderCopied: 'Order copied', orderHello: 'Hello KOLAB ERA! I would like to order:', orderErr: 'Please fill in your name, phone number and address first.',
       qvColor: 'Color', qvSize: 'Select Size', qvReviews: 'Reviews', qvAdd: (amt) => `Add to Bag — ${amt}`,
       toastAdded: (name, size) => `Added ${name} (${size}) to bag`,
       toastSaved: 'Saved to wishlist', toastUnsaved: 'Removed from saved',
@@ -1991,7 +1919,7 @@ window.generateQrMatrix = (function () {
     },
     km: {
       navShopAll: 'ទំនិញទាំងអស់', navHoodies: 'អាវរងាមួក', navShirts: 'អាវយឺត', navLookbook: 'រូបភាពម៉ូដ',
-      navPayment: 'KHQR និងកាត', navBag: 'កាបូប', languageLabel: 'ភាសា', currencyLabel: 'រូបិយប័ណ្ណ',
+      navPayment: 'KHQR', navBag: 'កាបូប', languageLabel: 'ភាសា', currencyLabel: 'រូបិយប័ណ្ណ',
       flipHint: 'ចុច ឬអូសដើម្បីបង្វិល', savedTitle: 'បានរក្សាទុក', savedEmpty: 'មិនទាន់មានទំនិញទេ។ ចុចរូបបេះដូងលើទំនិញ ដើម្បីរក្សាទុកនៅទីនេះ។', savedChoose: 'ជ្រើសរើសទំហំ',
       outfitTitle: 'ផ្គុំឈុតរបស់អ្នក', outfitHoodie: 'អាវរងាមួក', outfitShirt: 'អាវយឺត', outfitTotal: 'សរុបទាំងពីរ', outfitAdd: 'ដាក់ទាំងពីរចូលកាបូប', outfitAdded: 'ទំនិញទាំងពីរនៅក្នុងកាបូបហើយ',
       pairTitle: 'ស័ក្តិសមជាមួយ', finderOpen: 'ស្វែងរកទំហំ', finderHeight: 'កម្ពស់ (cm)', finderWeight: 'ទម្ងន់ (kg)', finderBtn: 'ពិនិត្យ',
@@ -1999,13 +1927,13 @@ window.generateQrMatrix = (function () {
       qvFront: 'ខាងមុខ', qvBackView: 'ខាងក្រោយ', searchPlaceholder: 'ស្វែងរកអាវរងាមួក អាវយឺត និងអាវសាច់ក្រណាត់...', clearBtn: 'លុប',
       heroStatus: 'ស៊េរីទី 04 · ដាក់លក់ហើយ', heroKhqrBadge: 'គាំទ្រ Bakong KHQR',
       heroLine1: 'ពាក់ស្ទីល', bestTitle: 'លក់ដាច់ជាងគេ', bestSaleBtn: 'មើលការបញ្ចុះតម្លៃ', filterSale: 'បញ្ចុះតម្លៃ',
-      heroDescHtml: 'អាវរងាមួក 480 GSM និងអាវយឺតគុណភាពខ្ពស់ផលិតមានកំណត់។ បង់ប្រាក់ងាយស្រួលតាម <strong>Bakong KHQR</strong> ឬ <strong>កាតធនាគារ</strong>។',
+      heroDescHtml: 'អាវរងាមួក 480 GSM និងអាវយឺតគុណភាពខ្ពស់ផលិតមានកំណត់។ បង់ប្រាក់ងាយស្រួលតាម <strong>Bakong KHQR</strong>។',
       ctaShopHoodies: 'ទិញអាវរងាមួក', ctaExploreShirts: 'មើលអាវយឺត',
-      metricGsm: 'ក្រណាត់ក្រាស់ GSM', metricDelivery: 'ដឹករហ័សភ្នំពេញ', metricReviews: '880+ ការវាយតម្លៃ',
+      metricGsm: 'ក្រណាត់ក្រាស់ GSM', metricDelivery: 'ដឹករហ័សភ្នំពេញ', metricReviews: 'ម៉ូដ Kolab',
       featuredDrop: 'ទំនិញពិសេស',
       marqueeItems: [
         'អាវរងាមួកក្រណាត់ 480 GSM', 'អាវយឺតសាច់ក្រាស់ 290 GSM', 'បង់ប្រាក់ភ្លាមៗតាម BAKONG KHQR',
-        'ទទួលកាត VISA និង MASTERCARD', 'ដឹកជញ្ជូនឥតគិតថ្លៃលើសពី $30', 'កូដបញ្ចុះតម្លៃ 10%: KOLAB10'
+        'បញ្ជាទិញតាម TELEGRAM', 'ដឹកជញ្ជូនឥតគិតថ្លៃលើសពី $30', 'កូដបញ្ចុះតម្លៃ 10%: KOLAB10'
       ],
       collectionEyebrow: 'សម្លៀកបំពាក់ · ស៊េរី 04', collectionTitle: 'អាវរងាមួក និងអាវយឺត',
       filterAll: 'ទាំងអស់', filterHoodies: 'អាវរងាមួក', filterShirts: 'អាវយឺត',
@@ -2016,36 +1944,36 @@ window.generateQrMatrix = (function () {
       lookFabric: 'ក្រណាត់', lookSizes: 'ទំហំ', lookDelivery: 'ដឹកជញ្ជូន', lookShop: (price) => `ទិញអាវនេះ · ${price}`,
       lookDeliveryVal: 'ភ្នំពេញ ដឹកក្នុងថ្ងៃ បើបញ្ជាទិញមុនម៉ោង 4 រសៀល។ ខេត្ត 1–2 ថ្ងៃ។',
       payEyebrow: 'ការបង់ប្រាក់ងាយស្រួល', payTitleHtml: 'បង់ប្រាក់តាមជម្រើសអ្នក។<br />រហ័ស និងសុវត្ថិភាព។',
-      payDescHtml: 'ស្កេនជាមួយកម្មវិធីធនាគារកម្ពុជាទាំងអស់តាម <strong>Bakong KHQR</strong> (ABA, ACLEDA, Wing, Canadia, Sathapana) ឬបង់តាម <strong>Visa, Mastercard, AMEX</strong>។',
-      tryCheckoutBtn: 'សាកល្បងការបង់ប្រាក់', scanAnyBank: 'ស្កេនបានគ្រប់ធនាគារ',
+      payDescHtml: 'ស្កេនជាមួយកម្មវិធីធនាគារកម្ពុជាទាំងអស់តាម <strong>Bakong KHQR</strong> (ABA, ACLEDA, Wing, Canadia, Sathapana)។',
+      tryCheckoutBtn: 'ទៅបង់ប្រាក់', scanAnyBank: 'ស្កេនបានគ្រប់ធនាគារ',
       footerTagline: 'អាវរងាមួក និងអាវយឺតរចនាបថសាមញ្ញទាន់សម័យ រចនានៅរាជធានីភ្នំពេញ ប្រទេសកម្ពុជា។',
-      footerShop: 'ទំនិញ', footerAll: 'ម៉ូដទាំងអស់', footerPayments: 'ការបង់ប្រាក់', footerCod: 'បង់ប្រាក់ពេលទទួលទំនិញ (ភ្នំពេញ)',
+      footerShop: 'ទំនិញ', footerAll: 'ម៉ូដទាំងអស់', footerPayments: 'ការបង់ប្រាក់',
       footerEarly: 'ទទួលព័ត៌មានមុនគេ', joinBtn: 'ចុះឈ្មោះ',
       footerPromoHtml: 'ប្រើកូដ <code>KOLAB10</code> បញ្ចុះ 10% ឬ <code>KHQR5</code> បញ្ចុះ 5%។',
-      footerDemoNote: 'គេហទំព័រគំរូ — ភ្ជាប់ API Bakong និង Stripe/ABA PayWay សម្រាប់ការបង់ប្រាក់ពិតប្រាកដ។',
+      footerDemoNote: 'ការបញ្ជាទិញផ្ញើតាម Telegram។',
       cartTitle: 'កាបូបទំនិញរបស់អ្នក', itemsSingular: 'មុខ', itemsPlural: 'មុខ',
       freeShipUnlocked: 'អ្នកទទួលបានការដឹកជញ្ជូនឥតគិតថ្លៃ!',
       freeShipMore: (amt) => `បន្ថែម ${amt} ទៀត ដើម្បីទទួលបានការដឹកជញ្ជូនឥតគិតថ្លៃ`,
       cartEmpty: 'កាបូបទំនិញរបស់អ្នកមិនទាន់មានទំនិញទេ។', browseCollection: 'មើលទំនិញ', removeBtn: 'លុបចេញ',
       promoPlaceholder: 'កូដបញ្ចុះតម្លៃ (KOLAB10 / KHQR5)', applyBtn: 'ប្រើប្រាស់',
       subtotalLabel: 'សរុបបណ្ដោះអាសន្ន', discountLabel: 'បញ្ចុះតម្លៃ', deliveryLabel: 'ថ្លៃដឹកជញ្ជូន', freeLabel: 'ឥតគិតថ្លៃ',
-      totalLabel: 'សរុប', totalDueLabel: 'ទឹកប្រាក់ត្រូវបង់', checkoutCta: 'បង់ប្រាក់ · KHQR និងកាត',
+      totalLabel: 'សរុប', totalDueLabel: 'ទឹកប្រាក់ត្រូវបង់', checkoutCta: 'បង់ប្រាក់ · KHQR',
       secureCheckout: 'ការបង់ប្រាក់សុវត្ថិភាព', completeOrder: 'បញ្ចប់ការបញ្ជាទិញ', orderConfirmedTitle: 'ការបញ្ជាទិញត្រូវបានបញ្ជាក់',
       stepDelivery: 'ព័ត៌មានដឹកជញ្ជូន', fieldFullName: 'ឈ្មោះពេញ', fieldPhone: 'លេខទូរស័ព្ទ',
       fieldAddress: 'អាសយដ្ឋាន / ខុនដូ', fieldCity: 'រាជធានី / ខេត្ត', fieldCurrency: 'រូបិយប័ណ្ណបង់ប្រាក់',
-      stepPayment: 'វិធីបង់ប្រាក់', tabKhqr: 'Bakong KHQR', tabCard: 'កាតធនាគារ',
+      stepPayment: 'វិធីបង់ប្រាក់', tabKhqr: 'Bakong KHQR',
       awaitingScan: 'កំពុងរង់ចាំការស្កេនបង់ប្រាក់',
       khqrTip: (amt) => `ស្កេន QR ពិនិត្យឈ្មោះ MONYRACHANA ROM រួចបញ្ចូលទឹកប្រាក់ ${amt} ក្នុងកម្មវិធីធនាគាររបស់អ្នក។`,
       copyKhqr: 'ចម្លងកូដ KHQR', saveQrImg: 'រក្សាទុករូបភាព QR',
-      confirmKhqrBtn: 'ខ្ញុំបានបង់ប្រាក់រួចហើយ',
-      sandboxNote: 'សូមរក្សាទុកវិក្កយបត្រធនាគាររបស់អ្នក។ ហាងនឹងពិនិត្យការបង់ប្រាក់ដោយផ្ទាល់។',
+      confirmKhqrBtn: 'បានបង់រួច · ផ្ញើការបញ្ជាទិញ',
+      sandboxNote: 'Telegram នឹងបើក ដោយមានសារបញ្ជាទិញរួចជាស្រេច។ សូមចុចផ្ញើ រួចផ្ញើរូបវិក្កយបត្រធនាគារ។',
       cardHolderShort: 'ឈ្មោះម្ចាស់កាត', cardExpiryShort: 'ផុតកំណត់', fieldCardName: 'ឈ្មោះនៅលើកាត',
       fieldCardNumber: 'លេខកាត', fieldExpiry: 'ថ្ងៃផុតកំណត់ (MM/YY)', fieldCvv: 'លេខកូដ CVV / CVC',
       payNow: (amt) => `បង់ប្រាក់ ${amt} ឥឡូវនេះ`, authorizingCard: 'កំពុងដំណើរការកាត...',
-      orderSummaryTitle: 'សេចក្ដីសង្ខេបការបញ្ជាទិញ', receiptEyebrow: 'បង់ប្រាក់បានជោគជ័យ', receiptHeading: 'អរគុណសម្រាប់ការបញ្ជាទិញ!',
-      receiptSub: 'ក្រុមការងារកំពុងរៀបចំវេចខ្ចប់ទំនិញរបស់អ្នកនៅភ្នំពេញ។', continueShopping: 'បន្តទិញទំនិញ',
+      orderSummaryTitle: 'សេចក្ដីសង្ខេបការបញ្ជាទិញ', receiptEyebrow: 'នៅសល់មួយជំហានទៀត', receiptHeading: 'សូមចុចផ្ញើក្នុង Telegram',
+      receiptSub: 'ហាងទទួលបានការបញ្ជាទិញ តែក្រោយពេលអ្នកចុចផ្ញើប៉ុណ្ណោះ។ បន្ទាប់មកផ្ញើរូបវិក្កយបត្រធនាគារ។ បើសារទទេ សូមចម្លងការបញ្ជាទិញ រួចបិទភ្ជាប់។', continueShopping: 'បន្តទិញទំនិញ',
       recOrderId: 'លេខបញ្ជាទិញ', recMethod: 'វិធីបង់ប្រាក់', recRef: 'លេខយោង', recAmount: 'ទឹកប្រាក់បានបង់',
-      recDeliver: 'ដឹកទៅកាន់', recPhone: 'លេខទូរស័ព្ទ', recStatus: 'ស្ថានភាព', recPreparing: 'កំពុងរៀបចំដឹកជញ្ជូន', recChecking: 'មិនទាន់ពិនិត្យការបង់ប្រាក់', recTotal: 'តម្លៃសរុប', receiptSubKhqr: 'សូមរក្សាទុកវិក្កយបត្រធនាគារ។ យើងនឹងវេចខ្ចប់ បន្ទាប់ពីពិនិត្យការបង់ប្រាក់រួច។', orderPlaced: 'បានដាក់ការបញ្ជាទិញ',
+      recDeliver: 'ដឹកទៅកាន់', recPhone: 'លេខទូរស័ព្ទ', recStatus: 'ស្ថានភាព', recPreparing: 'កំពុងរៀបចំដឹកជញ្ជូន', recChecking: 'មិនទាន់ពិនិត្យការបង់ប្រាក់', recTotal: 'តម្លៃសរុប', orderReady: 'ការបញ្ជាទិញរួចរាល់សម្រាប់ផ្ញើ', tgOpen: 'បើក Telegram', copyOrder: 'ចម្លងការបញ្ជាទិញ', orderCopied: 'បានចម្លងការបញ្ជាទិញ', orderHello: 'សួស្តី KOLAB ERA! ខ្ញុំចង់បញ្ជាទិញ៖', orderErr: 'សូមបំពេញឈ្មោះ លេខទូរស័ព្ទ និងអាសយដ្ឋានជាមុនសិន។',
       qvColor: 'ពណ៌', qvSize: 'ជ្រើសរើសទំហំ', qvReviews: 'ការវាយតម្លៃ', qvAdd: (amt) => `បន្ថែមចូលកាបូប — ${amt}`,
       toastAdded: (name, size) => `បានបន្ថែម ${name} (${size}) ចូលកាបូប`,
       toastSaved: 'បានរក្សាទុកក្នុងបញ្ជីចូលចិត្ត', toastUnsaved: 'បានដកចេញពីបញ្ជីចូលចិត្ត',
@@ -2094,7 +2022,7 @@ window.generateQrMatrix = (function () {
     finder: { open: false, cm: '', kg: '', result: null, error: false },
     outfit: { hoodies: 'kolab-black-pullover-hoodie', shirts: 'kolab-white-classic-tee', size: { hoodies: 'L', shirts: 'L' } },
     selectedColors: {}, cart: loadCart(), promo: null,
-    paymentMethod: 'khqr', activeQuickView: null, qvSize: 'L', qvColorIdx: 0,
+    activeQuickView: null, qvSize: 'L', qvColorIdx: 0,
     orderBillNo: '',
   };
 
@@ -2220,14 +2148,6 @@ window.generateQrMatrix = (function () {
       opt.classList.toggle('active', isActive);
       opt.setAttribute('aria-selected', String(isActive));
     });
-  }
-
-  function syncPayTabPill() {
-    const pill = $('#payTabPill');
-    $$('.pay-tab').forEach((tab) => tab.classList.toggle('active', tab.dataset.method === state.paymentMethod));
-    pill.style.transform = state.paymentMethod === 'khqr' ? 'translateX(0%)' : 'translateX(100%)';
-    $('#panelKhqr').hidden = state.paymentMethod !== 'khqr';
-    $('#panelCard').hidden = state.paymentMethod !== 'card';
   }
 
   function applyLanguage() {
@@ -2621,15 +2541,14 @@ window.generateQrMatrix = (function () {
     let s = ''; for (let i = 0; i < 6; i++) s += chars[Math.floor(Math.random() * chars.length)];
     return `KLB-${s}`;
   }
-  function openCheckout(isDemo = false) {
-    if (!state.cart.length && isDemo) addToCart('ash-grey-hoodie', 'L', 0);
+  function openCheckout() {
     if (!state.cart.length) { showToast(t('toastAddFirst')); return; }
     state.orderBillNo = generateBillNo();
     $('#checkoutBody').hidden = false; $('#receiptView').hidden = true;
     $('#checkoutTitle').textContent = t('completeOrder'); $('#shipCurr').value = state.currency;
     $('#cartDrawer').classList.remove('open'); $('#cartDrawer').setAttribute('aria-hidden', 'true');
     const modal = $('#checkoutModal'); modal.hidden = false; openBackdrop();
-    requestAnimationFrame(() => { modal.classList.add('show'); syncPayTabPill(); renderCheckoutSummary(); });
+    requestAnimationFrame(() => { modal.classList.add('show'); renderCheckoutSummary(); });
   }
 
   function renderCheckoutSummary() {
@@ -2651,67 +2570,35 @@ window.generateQrMatrix = (function () {
     $('#khqrCenterBadge').textContent = curr === 'KHR' ? '៛' : '$';
     $('#khqrTip').textContent = t('khqrTip')(formatMoney(totalUsd, curr));
     renderQrCanvas($('#khqrCanvasWrap'), KHQR_PAYLOAD, 200);
-    $('#payCardBtnText').textContent = t('payNow')(formatMoney(totalUsd, curr));
   }
 
-  function showReceipt(methodLabel, extraRef = '', unchecked = false) {
-    const { totalUsd } = getTotals();
-    const shipName = $('#shipName').value.trim() || 'Customer';
-    const shipPhone = $('#shipPhone').value.trim() || '—';
-    const shipCity = $('#shipCity').value;
-    const paidAmount = formatMoney(totalUsd, state.currency);
-    $('#checkoutBody').hidden = true; $('#receiptView').hidden = false; $('#checkoutTitle').textContent = t(unchecked ? 'orderPlaced' : 'orderConfirmedTitle');
-    $('[data-i18n="receiptEyebrow"]').textContent = t(unchecked ? 'recChecking' : 'receiptEyebrow');
-    $('[data-i18n="receiptSub"]').textContent = t(unchecked ? 'receiptSubKhqr' : 'receiptSub');
-    $('#receiptDetails').innerHTML = `
-      <div class="receipt-line"><span>${t('recOrderId')}</span><strong>${state.orderBillNo}</strong></div>
-      <div class="receipt-line"><span>${t('recMethod')}</span><strong>${methodLabel}</strong></div>
-      ${extraRef ? `<div class="receipt-line"><span>${t('recRef')}</span><strong>${extraRef}</strong></div>` : ''}
-      <div class="receipt-line"><span>${t(unchecked ? 'recTotal' : 'recAmount')}</span><strong>${paidAmount}</strong></div>
-      <div class="receipt-line"><span>${t('recDeliver')}</span><strong>${shipName} · ${shipCity}</strong></div>
-      <div class="receipt-line"><span>${t('recPhone')}</span><strong>${shipPhone}</strong></div>
-      <div class="receipt-line"><span>${t('recStatus')}</span><strong style="color:var(--${unchecked ? 'ink' : 'success'})">${t(unchecked ? 'recChecking' : 'recPreparing')}</strong></div>`;
+  const TELEGRAM_URL = 'https://t.me/MonyrachanaRom';
+  const esc = (s) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+
+  /* Builds the order message and opens the shop's Telegram chat with it already typed. The customer still presses Send. */
+  function sendOrder() {
+    const fields = ['#shipName', '#shipPhone', '#shipAddress'].map((s) => $(s));
+    const bad = fields.find((f) => !f.value.trim()) || (fields[1].value.replace(/\D/g, '').length < 8 ? fields[1] : null);
+    $('#orderError').hidden = !bad;
+    if (bad) { $('#orderError').textContent = t('orderErr'); showToast(t('orderErr')); bad.scrollIntoView({ block: 'center' }); bad.focus({ preventScroll: true }); return; }
+    if (!state.cart.length) return;
+    const [name, phone, address] = fields.map((f) => f.value.trim());
+    const city = $('#shipCity').value, { discountUsd, shippingUsd, totalUsd } = getTotals();
+    const total = `${formatMoney(totalUsd, 'USD')} (${formatMoney(totalUsd, 'KHR')})`;
+    const text = [t('orderHello'), `${t('recOrderId')}: ${state.orderBillNo}`, '',
+      ...state.cart.map((i) => `• ${byId(i.id).name} · ${i.size} × ${i.qty} = ${formatMoney(i.priceUsd * i.qty, 'USD')}`), '',
+      ...(state.promo ? [`${t('discountLabel')}: -${formatMoney(discountUsd, 'USD')}`] : []),
+      `${t('deliveryLabel')}: ${shippingUsd ? formatMoney(shippingUsd, 'USD') : t('freeLabel')}`,
+      `${t('recTotal')}: ${total}`, `${t('recMethod')}: KHQR`, '',
+      `${t('fieldFullName')}: ${name}`, `${t('fieldPhone')}: ${phone}`, `${t('fieldAddress')}: ${address}, ${city}`].join('\n');
+    state.orderText = text;
+    const url = `${TELEGRAM_URL}?text=${encodeURIComponent(text)}`;
+    $('#tgOrderLink').href = url;
+    window.open(url, '_blank', 'noopener');
+    $('#checkoutBody').hidden = true; $('#receiptView').hidden = false; $('#checkoutTitle').textContent = t('orderReady');
+    const line = (k, v) => `<div class="receipt-line"><span>${t(k)}</span><strong>${esc(v)}</strong></div>`;
+    $('#receiptDetails').innerHTML = line('recOrderId', state.orderBillNo) + line('recTotal', total) + line('recDeliver', `${name} · ${city}`) + line('recPhone', phone) + line('recStatus', t('recChecking'));
     state.cart = []; state.promo = null; saveCart(); renderCart();
-    showToast(unchecked ? t('orderPlaced') : t('toastOrderOk')(state.orderBillNo));
-  }
-
-  function detectCardBrand(num) {
-    const d = num.replace(/\D/g, '');
-    if (/^4/.test(d)) return 'VISA';
-    if (/^(5[1-5]|2[2-7])/.test(d)) return 'MASTERCARD';
-    if (/^3[47]/.test(d)) return 'AMEX';
-    return 'VISA';
-  }
-
-  function bindCardInputs() {
-    const vCard = $('#virtualCard'), holder = $('#cardHolder'), number = $('#cardNumber'), expiry = $('#cardExpiry'), cvv = $('#cardCvv');
-    holder.addEventListener('input', () => { $('#vcHolder').textContent = holder.value.trim().toUpperCase() || 'YOUR NAME'; });
-    number.addEventListener('input', () => {
-      const digits = number.value.replace(/\D/g, '').slice(0, 16);
-      const formatted = digits.match(/.{1,4}/g)?.join(' ') || '';
-      number.value = formatted; $('#vcNumber').textContent = formatted || '••••  ••••  ••••  ••••'; $('#vcBrand').textContent = detectCardBrand(digits);
-    });
-    expiry.addEventListener('input', () => {
-      const digits = expiry.value.replace(/\D/g, '').slice(0, 4);
-      expiry.value = digits.length >= 3 ? `${digits.slice(0, 2)}/${digits.slice(2)}` : digits;
-      $('#vcExpiry').textContent = expiry.value || 'MM/YY';
-    });
-    cvv.addEventListener('focus', () => vCard.classList.add('flipped'));
-    cvv.addEventListener('blur', () => vCard.classList.remove('flipped'));
-    cvv.addEventListener('input', () => { cvv.value = cvv.value.replace(/\D/g, '').slice(0, 4); $('#vcCvv').textContent = cvv.value || '•••'; });
-
-    $('#cardForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const err = $('#cardError'); err.hidden = true;
-      const digits = number.value.replace(/\D/g, '');
-      if (holder.value.trim().length < 2) { err.textContent = t('errName'); err.hidden = false; return; }
-      if (digits.length < 13) { err.textContent = t('errNum'); err.hidden = false; return; }
-      if (!/^\d{2}\/\d{2}$/.test(expiry.value)) { err.textContent = t('errExp'); err.hidden = false; return; }
-      if (cvv.value.length < 3) { err.textContent = t('errCvv'); err.hidden = false; return; }
-      const btn = $('#payCardBtn'), brand = detectCardBrand(digits), last4 = digits.slice(-4);
-      btn.classList.add('btn-processing'); $('#payCardBtnText').textContent = t('authorizingCard');
-      setTimeout(() => { btn.classList.remove('btn-processing'); showReceipt(`${brand} •••• ${last4}`, `AUTH-${Math.floor(100000 + Math.random() * 900000)}`); }, 1100);
-    });
   }
 
   function bindEvents() {
@@ -2784,9 +2671,8 @@ window.generateQrMatrix = (function () {
     });
     $('#removePromoBtn').addEventListener('click', () => { state.promo = null; renderCart(); showToast(t('toastPromoRemoved')); });
 
-    $('#proceedCheckoutBtn').addEventListener('click', () => openCheckout(false));
-    $('#demoCheckoutBtn').addEventListener('click', () => openCheckout(true));
-    $$('.pay-tab').forEach((tab) => tab.addEventListener('click', () => { state.paymentMethod = tab.dataset.method; syncPayTabPill(); }));
+    $('#proceedCheckoutBtn').addEventListener('click', openCheckout);
+    $('#demoCheckoutBtn').addEventListener('click', openCheckout);
 
     $('#copyKhqrBtn').addEventListener('click', async () => {
       try {
@@ -2800,7 +2686,10 @@ window.generateQrMatrix = (function () {
       const a = document.createElement('a'); a.download = `KOLAB-KHQR-${state.orderBillNo || 'ORDER'}.png`; a.href = canvas.toDataURL('image/png'); a.click();
       showToast(t('toastQrSaved'));
     });
-    $('#confirmKhqrBtn').addEventListener('click', () => showReceipt('KHQR', '', true));
+    $('#confirmKhqrBtn').addEventListener('click', sendOrder);
+    $('#copyOrderBtn').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(state.orderText); showToast(t('orderCopied')); } catch { showToast('Copy failed'); }
+    });
     $('#newsletterForm').addEventListener('submit', (e) => { e.preventDefault(); $('#newsletterEmail').value = ''; showToast(t('toastWelcome')); });
 
     window.addEventListener('scroll', () => {
@@ -2815,7 +2704,6 @@ window.generateQrMatrix = (function () {
     document.documentElement.setAttribute('data-tint', state.tint);
     bindEvents();
     bindFeatures();
-    bindCardInputs();
     applyLanguage();
     renderQrCanvas($('#promoQrWrap'), KHQR_PAYLOAD, 160);
   }
